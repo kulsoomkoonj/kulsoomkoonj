@@ -25,11 +25,12 @@ Building enterprise web applications, backend APIs, and practical **Generative &
 
 ### Featured Projects
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**AI-Coding-Studio**](https://github.com/kulsoomkoonj/AI-Coding-Studio) | Local-first AI coding agent with approval-gated multi-step edits, verification, and rollback | React, Monaco, Node.js, Ollama |
-| [**Assignments-Evaluator**](https://github.com/kulsoomkoonj/Assignments-Evaluator) | **Gradely AI** — Document rubric extraction and AI-assisted assignment grading ([Live Demo](https://assignments-evaluator.vercel.app)) | Python, FastAPI, Gemini |
-| [**weight-loss-tracker**](https://github.com/kulsoomkoonj/weight-loss-tracker) | **Sehat Companion** — Client-side nutrition & hydration tracker with vision-based food scanning | JavaScript, Gemini Vision |
+| Project | Description | Stack | Status |
+| --- | --- | --- | --- |
+| [**AI-Coding-Studio**](https://github.com/kulsoomkoonj/AI-Coding-Studio) | Local-first AI coding agent with approval-gated multi-step edits, test verification, and rollback | React, Monaco, Node.js, Ollama | [![CI](https://github.com/kulsoomkoonj/AI-Coding-Studio/actions/workflows/ci.yml/badge.svg)](https://github.com/kulsoomkoonj/AI-Coding-Studio/actions/workflows/ci.yml) |
+| [**Assignments-Evaluator**](https://github.com/kulsoomkoonj/Assignments-Evaluator) | **Gradely AI** — Document rubric extraction and AI-assisted assignment grading ([Live Demo](https://assignments-evaluator.vercel.app)) | Python, FastAPI, Gemini | [![CI](https://github.com/kulsoomkoonj/Assignments-Evaluator/actions/workflows/ci.yml/badge.svg)](https://github.com/kulsoomkoonj/Assignments-Evaluator/actions/workflows/ci.yml) |
+| [**weight-loss-tracker**](https://github.com/kulsoomkoonj/weight-loss-tracker) | **Sehat Companion** — Client-side nutrition & hydration tracker with Gemini Vision food scanning | JavaScript, Gemini Vision | ![License: MIT](https://img.shields.io/badge/License-MIT-1F2937?style=flat-square) |
+| [**kulsoom-koonj-portfolio**](https://github.com/kulsoomkoonj/kulsoom-koonj-portfolio) | Developer portfolio with Next.js 15, React 19, TypeScript, and an AI assistant | Next.js, React, TypeScript | ![License: MIT](https://img.shields.io/badge/License-MIT-1F2937?style=flat-square) |
 
 ---
 
@@ -43,6 +44,9 @@ Building enterprise web applications, backend APIs, and practical **Generative &
 ### Connect
 - **LinkedIn:** [linkedin.com/in/kulsoom-koonj](https://www.linkedin.com/in/kulsoom-koonj/)
 - **GitHub:** [github.com/kulsoomkoonj](https://github.com/kulsoomkoonj)
+
+
+
 
 
 
